@@ -1,5 +1,7 @@
 The next few pages will introduce you into the topics of ECS, Game & Scene management, and Events.
 
+***
+
 ECS is the most important topic demonstrated in Tynted Engine. Much of the implementation is based off of resources that will be on the last page of the Theory part of the Wiki. I recommend reading through these pages as they are the main reason for the creation of this engine, and it is useful knowledge in game programming in general.
 
 Game and Scene management will go through the various generalizations, and implementation techniques utilized in the theoretical area of the engine. They help you as the game programmer to implement whatever you need to make your game run the way you want it to.
