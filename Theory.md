@@ -7,3 +7,5 @@ Game and Scene management will go through the various generalizations, and imple
 Events will skim through the general C# implementation, and explain the importance of events in the engine. That page will also introduce topics such as communication between systems, and the best way to make sure to reduce Class Coupling to a minimum.
 
 I hope you find the theory of these to be well explained, and get you on your way to using Tynted Engine in the best way you can!
+
+[ECS Basics](https://github.com/rogersteve97/Tynted-Engine/wiki/ECS-Basics)
