@@ -4,7 +4,7 @@ _Note_
 I am using Visual Studio 2019, but most of the versions after 2010 should work.
 
 _Note 2_
-If you have a current project and are looking to use Tynted Engine in it, you can skip to step FIXME.
+If you have a current project and are looking to use Tynted Engine in it, you can skip to step 2.
 
 1. Download Tynted Engine
 
