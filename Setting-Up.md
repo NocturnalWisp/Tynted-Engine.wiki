@@ -22,6 +22,8 @@ To use the Engine in your project, link the DLL of Tynted Engine and each csfml 
 _Note_
 I also recommend you add a reference to System.Numerics under the assemblies tab of the add reference menu as Box2d uses it as well.
 
-[[]]
+[[https://github.com/rogersteve97/TyntedWikiResources/blob/master/Setup_AddReference.gif|alt=Add Reference]]
+
+[[https://github.com/rogersteve97/TyntedWikiResources/blob/master/Setup_AddReferences.PNG|alt=Add Engine References]]
 
 4. 
