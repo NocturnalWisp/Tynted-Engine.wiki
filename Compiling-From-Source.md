@@ -1,4 +1,4 @@
-Generally you would not need to compile Tynted Engine from the source code, but if you want to try out some of the newest features, or just want to do it just cause, then it's fairly simple.
+Generally you would not need to compile Tynted Engine from the source code, but if you want to try out some of the newest features, or you want to do it just cause, then it's fairly simple.
 
 ***
 
