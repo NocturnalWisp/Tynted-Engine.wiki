@@ -39,5 +39,9 @@ You should end up with something similar to this:
 
 Now that the csfml files are within the project, you need to add those files to the project's assembly.
 
-    Go to the solution explorer and select _show all files_.
+* Go to the solution explorer and select _show all files_.
+* Select each of the csfml files
+* Right-Click select _Include in Project_
+* Right-Click select _Properties_
+* Set _Copy to Output Directory_ to _Copy if Newer_
 
