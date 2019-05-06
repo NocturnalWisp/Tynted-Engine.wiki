@@ -2,6 +2,7 @@
 
 1. [Home](https://github.com/rogersteve97/Tynted-Engine/wiki)
 2. [Setting Up](https://github.com/rogersteve97/Tynted-Engine/wiki/Setting-Up)
+3. [Compiling From Source](https://github.com/rogersteve97/Tynted-Engine/wiki/Compiling-From-Source)
 
 **API**
 
