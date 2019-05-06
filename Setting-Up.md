@@ -15,15 +15,21 @@ Firstly download the Tynted Engine DLL from releases on this github repository, 
 Next you need to create a new C# **framework** project.
 [[https://github.com/rogersteve97/TyntedWikiResources/blob/master/Setup_CreateProject.PNG|alt=Create Project]]
 
-3. Add a reference to the DLL
+3. Add a reference to the Tynted Engine DLL
 
-To use the Engine in your project, link the DLL of Tynted Engine and each csfml DLL you previously downloaded. In the solution explorer right-click references, select add reference and browse to the location that the DLL's are at.
+To use the Engine in your project, link the DLL of Tynted Engine you previously downloaded. In the solution explorer right-click references, select add reference and browse to the location that the Tynted Engine DLL is at.
 
 _Note_
 I also recommend you add a reference to System.Numerics under the assemblies tab of the add reference menu as Box2d uses it as well.
 
 [[https://github.com/rogersteve97/TyntedWikiResources/blob/master/Setup_AddReference.gif|alt=Add Reference]]
 
-[[https://github.com/rogersteve97/TyntedWikiResources/blob/master/Setup_AddReferences.PNG|alt=Add Engine References]]
+[[https://github.com/rogersteve97/TyntedWikiResources/blob/master/Setup_AddReference.PNG|alt=Add Engine References]]
 
-4. 
+4. Add csfml DLL's to the project directory
+
+In order for the Engine to be able to work, it requires the csfml DLL files also included in the file you previously downloaded.
+
+You need to grab the csfml files that were downloaded, and place them in your project directory.
+
+[[https://github.com/rogersteve97/TyntedWikiResources/blob/master/Setup_CSFMLDLLs.PNG|alt=csfml DLL's]]
