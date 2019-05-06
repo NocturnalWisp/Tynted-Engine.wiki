@@ -32,4 +32,5 @@ In order for the Engine to be able to work, it requires the csfml DLL files also
 
 You need to grab the csfml files that were downloaded, and place them in your project directory.
 
+You should end up with something similar to this:
 [[https://github.com/rogersteve97/TyntedWikiResources/blob/master/Setup_CSFMLDLLs.PNG|alt=csfml DLL's]]
