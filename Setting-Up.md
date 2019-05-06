@@ -1,6 +1,27 @@
-Setting up a new project using Tynted Engine is fairly simple. Tynted Engine is packaged as a simple DLL file, and can easily be placed in a new C# application and utilized.
+Setting up a new project using Tynted Engine is fairly simple. Tynted Engine is packaged as a simple DLL file, and can easily be placed in a new C# application and utilized. 
 
-1. Create a new C# project.
+_Note_
+I am using Visual Studio 2019, but most of the versions after 2010 should work.
+
+_Note 2_
+If you have a current project and are looking to use Tynted Engine in it, you can skip to step FIXME.
+
+1. Download Tynted Engine
+
+Firstly download the Tynted Engine DLL from releases on this github repository, or compile from source by following this tutorial: FIXME.
+
+2. Create a new C# project
+
+Next you need to create a new C# **framework** project.
 [[https://github.com/rogersteve97/TyntedWikiResources/blob/master/Setup_CreateProject.PNG|alt=Create Project]]
 
-2. 
+3. Add a reference to the DLL
+
+To use the Engine in your project, link the DLL of Tynted Engine and each csfml DLL you previously downloaded. In the solution explorer right-click references, select add reference and browse to the location that the DLL's are at.
+
+_Note_
+I also recommend you add a reference to System.Numerics under the assemblies tab of the add reference menu as Box2d uses it as well.
+
+[[]]
+
+4. 
