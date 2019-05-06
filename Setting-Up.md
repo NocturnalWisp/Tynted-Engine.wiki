@@ -34,3 +34,9 @@ You need to grab the csfml files that were downloaded, and place them in your pr
 
 You should end up with something similar to this:
 [[https://github.com/rogersteve97/TyntedWikiResources/blob/master/Setup_CSFMLDLLs.PNG|alt=csfml DLL's]]
+
+5. Include the csfml files in the project
+
+Now that the csfml files are within the project, you need to add those files to the project's assembly.
+
+  1. 
