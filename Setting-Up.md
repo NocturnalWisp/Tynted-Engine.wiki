@@ -8,7 +8,7 @@ _Note 2_
 
 If you have a current project and are looking to use Tynted Engine in it, you can ignore step 2.
 
-**1. Download Tynted Engine**
+## 1. Download Tynted Engine
 
 Firstly download the Tynted Engine DLL from releases on this github repository, or compile from source by following this tutorial: [Compile From Source](https://github.com/rogersteve97/Tynted-Engine/wiki/Compiling-From-Source).
 
