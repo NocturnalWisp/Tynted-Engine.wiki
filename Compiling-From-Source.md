@@ -2,7 +2,7 @@ Generally you would not need to compile Tynted Engine from the source code, but 
 
 ***
 
-1. You can either clone the engine's repository, or just download the zip.
+1. You can either clone the engine's repository, or just download the zip. Source: [Tynted Engine](https://github.com/rogersteve97/Tynted-Engine)
 
 [[https://github.com/rogersteve97/TyntedWikiResources/blob/master/CompileSource_Download.PNG|alt="Download"]]
 
