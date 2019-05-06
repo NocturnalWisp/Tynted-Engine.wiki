@@ -60,3 +60,5 @@ This is an example of an empty game class:
 Now that those things are set up, you can go into the main program file, often denoted in a new project by the name: "Program.cs". Once you have found the main function, you can add this to it: (Of course replacing TestGame with the name of the game class you created.)
 [[https://github.com/rogersteve97/TyntedWikiResources/blob/master/Setup_RunGame.PNG|alt=Run Game]]
 
+### Now you are ready to start work on your game!
+
