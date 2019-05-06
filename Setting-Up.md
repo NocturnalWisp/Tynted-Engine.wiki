@@ -43,5 +43,20 @@ Now that the csfml files are within the project, you need to add those files to 
 * Select each of the csfml files
 * Right-Click select _Include in Project_
 * Right-Click select _Properties_
-* Set _Copy to Output Directory_ to _Copy if Newer_
+* Set _Copy to Output Directory_ to _Copy always_
+* Also make sure that _Build Action_ is set to _Content_ or _Embedded Resource_
+
+[[https://github.com/rogersteve97/TyntedWikiResources/blob/master/Setup_AddCSFMLFiles.gif|alt=Add csfml Files]]
+
+6. Create the game class
+
+In order for the Tynted Engine to properly run, you need to create a new class that will inherit from Game.
+
+This is an example of an empty class:
+[[https://github.com/rogersteve97/TyntedWikiResources/blob/master/Setup_GameClass.PNG|alt=Game Class]]
+
+7. Run the Game from Program
+
+Now that those things are set up, you can go into the main program file, often denoted in a new project by the name: "Program.cs". Once you have found the main function, you can add this to it: (Of course replacing TestGame with the name of the game class you created.)
+[[https://github.com/rogersteve97/TyntedWikiResources/blob/master/Setup_RunGame.PNG|alt=Run Game]]
 
