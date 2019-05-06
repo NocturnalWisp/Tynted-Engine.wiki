@@ -52,7 +52,7 @@ Now that the csfml files are within the project, you need to add those files to 
 
 In order for the Tynted Engine to properly run, you need to create a new class that will inherit from Game.
 
-This is an example of an empty class:
+This is an example of an empty game class:
 [[https://github.com/rogersteve97/TyntedWikiResources/blob/master/Setup_GameClass.PNG|alt=Game Class]]
 
 7. Run the Game from Program
