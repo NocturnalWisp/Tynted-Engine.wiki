@@ -46,6 +46,9 @@ Now that the csfml files are within the project, you need to add those files to 
 * Set _Copy to Output Directory_ to _Copy always_
 * Also make sure that _Build Action_ is set to _Content_ or _Embedded Resource_
 
+_Note_
+You may need to clean and rebuild the project after doing this, it often causes problems in visual studio because you are changing assemblies. I also suggest trying to set _Copy to Output Directory_ to _Copy if newer_ if it is acting up still later on when you build it.
+
 [[https://github.com/rogersteve97/TyntedWikiResources/blob/master/Setup_AddCSFMLFiles.gif|alt=Add csfml Files]]
 
 6. Create the game class
