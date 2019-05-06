@@ -2,18 +2,18 @@ Generally you would not need to compile Tynted Engine from the source code, but 
 
 ***
 
-1. You can either clone the engine's repository, or just download the zip. 
+**1. You can either clone the engine's repository, or just download the zip. **
 
 [[https://github.com/rogersteve97/TyntedWikiResources/blob/master/CompileSource_Download.PNG|alt="Download"]]
 
-2. Extract the zip and open up the resulting folder.
-3. Double click the solution to open up the project in Visual Studio
-4. Switch the Configuration Mode to Release
+**2. Extract the zip and open up the resulting folder.**
+**3. Double click the solution to open up the project in Visual Studio**
+**4. Switch the Configuration Mode to Release**
 
 [[https://github.com/rogersteve97/TyntedWikiResources/blob/master/CompileSource_ConfigMode.gif|alt=Set Config Mode]]
 
-5. Build the project with _Ctrl + Shift + B_
-6. Find the resulting built binaries in the project _/bin/Release_ folder
+**5. Build the project with _Ctrl + Shift + B_**
+**6. Find the resulting built binaries in the project _/bin/Release_ folder**
 
 [[https://github.com/rogersteve97/TyntedWikiResources/blob/master/CompileSource_ResultingBinaries.PNG|alt=Resulting Binaries]]
 
