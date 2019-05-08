@@ -13,9 +13,8 @@
 ## [Theory](https://github.com/rogersteve97/Tynted-Engine/wiki/Theory)
 * [ECS Basics](https://github.com/rogersteve97/Tynted-Engine/wiki/ECS-Basics)
 * [Game and Scenes]()
-## [Creating Your First Game]()
+## [Your First Game]()
 ## [Game]()
-* [Options/GameTime]()
 
 ## Entities
 * [Creation and Implementation]()
