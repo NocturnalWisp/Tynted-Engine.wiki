@@ -14,9 +14,9 @@
 * [ECS Basics](https://github.com/rogersteve97/Tynted-Engine/wiki/ECS-Basics)
 * [Game and Scenes]()
 
-**[Your First Game]()**
-**[Game Class]()**
-**[ECSManager]()**
+**[Your First Game]()**  
+**[Game Class]()**  
+**[ECSManager]()**  
 
 ## Entities
 * [Creation and Implementation]()
@@ -33,9 +33,10 @@
   * [Creation]()
   * [Subscribing]()
 
-**[Input]()**
-**[Audio]()**
+**[Input]()**  
+**[Audio]()**  
 **[Physics]()**
+
 # **Examples**
 
 * 
