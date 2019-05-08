@@ -13,17 +13,17 @@
 * [Entity Class](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Entity-Class)
   * [EntityData struct](https://github.com/NocturnalWisp/Tynted-Engine/wiki/EntityData-Struct)
 * [Component Class](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Component-Class)
-  * [IComponent interface]()
-  * [EntityComponent struct]()
-  * [EntityComponentIdentifier struct]()
-* [System Class]()
-  * [System Attributes]()
+  * [IComponent interface](https://github.com/NocturnalWisp/Tynted-Engine/wiki/IComponent-Interface)
+  * [EntityComponent struct](https://github.com/NocturnalWisp/Tynted-Engine/wiki/EntityComponent-Struct)
+  * [EntityComponentIdentifier struct](https://github.com/NocturnalWisp/Tynted-Engine/wiki/EntityComponentIdentifier-Struct)
+* [System Class](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Class)
+  * [System Attributes](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes-Reference)
 * Events
-  * [Actions]()
-  * [TyntedEvents Class]()
-* [InputManager Class]()
-  * [KeyBinding Class]()
-* [Util namespace]()
+  * [Actions](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Tynted-Engine-Actions-Reference)
+  * [TyntedEvents Classes](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Tynted-Events-Classes)
+* [InputManager Class](https://github.com/NocturnalWisp/Tynted-Engine/wiki/InputManager-Class)
+  * [KeyBinding Class](https://github.com/NocturnalWisp/Tynted-Engine/wiki/KeyBinding-Class)
+* [Util namespace](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Util-Functions)
 
 # **Docs**
 
