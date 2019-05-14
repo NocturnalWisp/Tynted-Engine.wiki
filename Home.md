@@ -2,7 +2,7 @@
 
 Welcome to the Tynted-Engine wiki!
 
-There is much for you to learn whether thought the API, Docs, or even the examples. I hope you find what you are looking for!
+There is much for you to learn whether through the API, Docs, or even the examples. I hope you find what you are looking for!
 
 You can find what you need on the side bar. The API is a functional documentation intended as a reference to the programmatic implementation of the explanations demonstrated in the Docs. The docs are useful for knowledge reading and understanding the inner workings of Tynted Engine, and how you can use it to create your game. The Examples can be helpful in understanding practical uses of the engine.
 
