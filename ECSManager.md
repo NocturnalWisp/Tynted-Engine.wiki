@@ -1,1 +1,1 @@
-h
+The ECSManager is the most important class in Tynted Engine. It contains static functions intended to add, remove, or alter all the different kind of objects the engine handles. The API 
