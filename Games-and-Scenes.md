@@ -42,3 +42,14 @@ Args
 2. isPath - If this is true, it will search for a json file at the specified path "scene" argument. If false, it will just create a new empty scene with the name of the "scene" argument.
 3. variables - This argument is used only if the isPath argument is true; you can set it to null otherwise. This is where you set the variables that the json can utilize with the "@" sign. You will find out more about it below.
 
+### Json Scenes
+
+
+# [Scene Manager](https://github.com/NocturnalWisp/Tynted-Engine/wiki/SceneManager-Class)
+In order to actually use a scene, you need to load it into the SceneManager. The SceneManager controls every single scene in various ways. 
+
+### The Static Scene
+The one abstract principle of the SceneManager is the "static scene." The static scene is basically one scene that runs in the background at all points in time that the game is running. All entities that are created without the scene name specified are placed in this "scene." This "scene" is never destroyed, and you can think of it as persistent entities when scenes are destroyed or moved around.
+
+### Functions
+
