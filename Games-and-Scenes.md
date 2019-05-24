@@ -2,7 +2,7 @@
 Both the Game and Scene classes are utilized to organize the game into its various components. The game differs in that it controls the whole game, each scene control "mini" games.
 
 # [Game](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Game-Class)
-The game class has 4 main functions that you will utilize. 
+The game class has 4 main functions that you will utilize. The best way to use the game class is to create your own custom class, and inherit directly from it. That way all of the override functions will be available to you.
 
 ### Run
 The run function is used only once in a program. Often placed in the Program.cs file, this function initializes each of the games initial functions, and starts the main loop that will run until the game is closed. The main feature of the game is the RenderWindow from the SFML library. All draw functions, and various other things are built off of the SFML window.
@@ -30,3 +30,15 @@ using (YourGameClass game = new YourGameClass(GameOptions.Default))
     game.Run();
 }
 ```
+
+# Scene
+The scene is technically not needed to create and run a game, but it is highly recommended as the functionality makes the process of iterative design quicker, and easier. To create a scene, you do not need to create a custom class to inherit from it, (though you could if you so required) in fact, the best way to implement a scene is to create a json file in the scene format. This format is outlined later on this page. 
+
+### Functions
+The scene has the 3 main functions the game has, that is Initialize, Update, and Draw. It also has one very important constructor. This constructor accepts 3 arguments.
+
+Args
+1. scene - This is the path or the name of the scene depending on the chosen option of the next argument.
+2. isPath - If this is true, it will search for a json file at the specified path "scene" argument. If false, it will just create a new empty scene with the name of the "scene" argument.
+3. variables - This argument is used only if the isPath argument is true; you can set it to null otherwise. This is where you set the variables that the json can utilize with the "@" sign. You will find out more about it below.
+
