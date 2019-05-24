@@ -25,7 +25,7 @@ You should only be utilizing the game class to initialize all the various scenes
 
 I highly recommend running the game this way, as it is this quickest and easiest to setup:
 ```csharp
-using (YourGameClass game = new YourGameClass)
+using (YourGameClass game = new YourGameClass(GameOptions.Default))
 {
     game.Run();
 }
