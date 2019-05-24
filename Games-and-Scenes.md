@@ -35,9 +35,7 @@ using (YourGameClass game = new YourGameClass(GameOptions.Default))
 The scene is technically not needed to create and run a game, but it is highly recommended as the functionality makes the process of iterative design quicker, and easier. To create a scene, you do not need to create a custom class to inherit from it, (though you could if you so required) in fact, the best way to implement a scene is to create a json file in the scene format. This format is outlined later on this page. 
 
 ### Functions
-The scene has the 3 main functions the game has, that is Initialize, Update, and Draw. It also has one very important constructor. This constructor accepts 3 arguments.
-
-Args
+The scene has the 3 main functions the game has, that is Initialize, Update, and Draw. It also has one very important constructor. This constructor accepts 3 arguments:
 1. scene - This is the path or the name of the scene depending on the chosen option of the next argument.
 2. isPath - If this is true, it will search for a json file at the specified path "scene" argument. If false, it will just create a new empty scene with the name of the "scene" argument.
 3. variables - This argument is used only if the isPath argument is true; you can set it to null otherwise. This is where you set the variables that the json can utilize with the "@" sign. You will find out more about it below.
