@@ -31,7 +31,7 @@ using (YourGameClass game = new YourGameClass(GameOptions.Default))
 }
 ```
 
-# Scene
+# [Scene](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Scene-Class)
 The scene is technically not needed to create and run a game, but it is highly recommended as the functionality makes the process of iterative design quicker, and easier. To create a scene, you do not need to create a custom class to inherit from it, (though you could if you so required) in fact, the best way to implement a scene is to create a json file in the scene format. This format is outlined later on this page. 
 
 ### Functions
