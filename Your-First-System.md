@@ -4,15 +4,20 @@ Alright, so having created the game in the first scene, systems happen to be rel
 ## Setting Up a System
 First you need to create your own custom class inheriting from [System](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Class). This shell will be where you place all of your logic. I am going to create a "moving object" system which will move objects 😛 
 ```csharp
+using Tynted;
+
 public class MovingObjectSystem : System
 {
-	
+    
 }
 ```
 
 ## Overrides
 Now we can implement the overrides. (Same as the game class with two extra.)
 ```csharp
+using Tynted;
+using Tynted.SFML.Graphics;
+
 public class MovingObjectSystem : System
     public override void Initialize()
     {
@@ -28,4 +33,45 @@ public class MovingObjectSystem : System
     {
         
     }
+}
 ```
+
+## Attributes
+This topic is a bit more complicated and involves using attributes to determine what entities the system will have access to. There are currently 3 different attributes that determine different aspects of an entity:
+* [GetComponents](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes-Reference) - Requires the entity to have each of the passed components.
+* [RequireTags](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes-Reference) - Selects only entities with one of those tags.
+* [RequireScenes](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes-Reference) - Selects only the entities in one of those scenes.
+
+To start off simple, we are going to use GetComponents. It's syntax is easy enough:
+```csharp
+[GetComponents(typeof(Components.Transform))]
+```
+We place that just before the class deceleration which end up looking like this:
+```csharp
+using Tynted;
+using Tynted.SFML.Graphics;
+//This just sets a global reference to Components.Transform through the name Transform,
+//I often use this because of how SFML and Box2d have their own Transform classes.
+using Transform = Components.Transform;
+
+[GetComponents(typeof(Components.Transform))]
+public class MovingObjectSystem : System
+    public override void Initialize()
+    {
+	
+    }
+
+    public override void Update(GameTime gameTime)
+    {
+        
+    }
+
+    public override void Draw(RenderWindow renderWindow)
+    {
+        
+    }
+}
+```
+
+# Congradulations
+And there you have it, your first system. That wasn't so hard was it? Now head on over to making your own [Component](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-Component).
