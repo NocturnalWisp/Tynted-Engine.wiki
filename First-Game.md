@@ -43,7 +43,9 @@ public class YourGameName : Game
 Now we have the shell of the game, let's put some entities in to add a little flavor. I have also removed the unnecessary functions, as we do not need them.
 ```csharp
 using Tynted;
+using Tynted.Components;
 using Tynted.SFML.Graphics;
+using Box2DNet.Common;
 
 public class YourGameName : Game
 {
@@ -51,7 +53,14 @@ public class YourGameName : Game
 
     public override void Initialize()
     {
+        //Create the entity.
+        ECSManager.CreateEntity("Test1");
         
+        //Add Components to the entity.
+        ECSManager.RegisterEntityComponents(new List<EntityComponentIdentifier>()
+        {
+            new EntityComponentIdentifier("Test1", new Transform(new Vec2(200, 200)))
+        });
     }
 }
 ```
