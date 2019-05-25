@@ -49,3 +49,7 @@ using (Game game = new YourGameName(GameOptions.Default))
     game.Run();
 }
 ```
+
+## Congratulations
+You have completed the first part!
+Check out how to create your own [systems]().
