@@ -2,7 +2,7 @@
 The ECSManager is the most important class in Tynted Engine. It contains static functions intended to add, remove, or alter all the different kind of objects the engine handles. The API for it can be found [here](https://github.com/NocturnalWisp/Tynted-Engine/wiki/ECSManager-Reference).
 
 ## Functions
-There are many different functions that are part of this class, but there are some main ones that should be gone over:
+There are many different functions to do with Systems, Components, Entities, and Events, but there are some main ones that should be gone over:
 * AddSystem - Places a system into Tynted Engine so it can be utilized whenever it is needed.
 * AddComponent - Much like the AddSystem, it differs in how it adds a component that can be added to entities.
 
