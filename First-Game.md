@@ -4,6 +4,8 @@ So, hopefully you have a good grasp upon the way the Game and Scenes work. As a 
 ## Creating the Game Class
 This is fairly easy. Just start off by creating a new class that inherits from game.
 ```csharp
+include Tynted;
+
 public class YourGameName : Game
 {
     public YourGameName(GameOptions options) : base(options) { }
@@ -14,10 +16,26 @@ public class YourGameName : Game
 ## Overridables
 Now you can override the three main functions.
 ```csharp
+include Tynted;
+include Tynted.SFML.Graphics;
+
 public class YourGameName : Game
 {
-> `public YourGameName(GameOptions options) : base(options) { }`
+    public YourGameName(GameOptions options) : base(options) { }
 
-    public 
+    public override void Initialize()
+    {
+        
+    }
+
+    public override void Update(GameTime gameTime)
+    {
+        
+    }
+
+    public override void Draw(RenderWindow renderWindow)
+    {
+        
+    }
 }
 ```
