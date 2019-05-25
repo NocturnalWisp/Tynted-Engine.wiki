@@ -39,6 +39,23 @@ public class YourGameName : Game
 }
 ```
 
+## Adding An Entity
+Now we have the shell of the game, let's put some entities in to add a little flavor. I have also removed the unnecessary functions, as we do not need them.
+```csharp
+using Tynted;
+using Tynted.SFML.Graphics;
+
+public class YourGameName : Game
+{
+    public YourGameName(GameOptions options) : base(options) { }
+
+    public override void Initialize()
+    {
+        
+    }
+}
+```
+
 ## Connecting With the Program
 Now that the game class is "complete," we can head over to the Program.cs and update it to actually run the game.
 ```csharp
