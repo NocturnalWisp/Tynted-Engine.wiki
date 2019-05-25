@@ -31,7 +31,7 @@
 * [ECS Basics](https://github.com/rogersteve97/Tynted-Engine/wiki/ECS-Basics)
 * [Game and Scenes](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Games-and-Scenes)
 
-**[Your First Game](https://github.com/NocturnalWisp/Tynted-Engine/wiki/First-Game)** 
+**[Your First Game](https://github.com/NocturnalWisp/Tynted-Engine/wiki/First-Game)**  
 **[ECSManager](https://github.com/NocturnalWisp/Tynted-Engine/wiki/ECSManager)**  
 
 ## Entities
