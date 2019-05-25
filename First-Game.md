@@ -59,4 +59,4 @@ class Program
 
 ## Congratulations
 You have completed the first part!
-Check out how to create your own [systems]().
+Check out how to create your own [systems](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-System).
