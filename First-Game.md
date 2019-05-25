@@ -43,11 +43,13 @@ public class YourGameName : Game
 ## Connecting With the Program
 Now that the game class is "complete," we can head over to the Program.cs and update it to actually run the game.
 ```csharp
+using Tynted;
+
 class Program
 {
 	static void Main(string[] args)
 	{
-		using (TestGame game = new TestGame(Tynted.GameOptions.Default))
+		using (Game game = new YourGameName(GameOptions.Default))
 		{
 			game.Run();
 		}
