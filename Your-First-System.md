@@ -91,7 +91,21 @@ public class MovingObjectSystem : System
 
     public override void Update(GameTime gameTime)
     {
-        
+        //This gets all the entities the system has grabbed.
+        var allEntities = GetEntities();
+
+        //Loop through each entity in that list.
+        foreach (Entity entity in allEntities)
+        {
+            //Grab the transform component off the current entity.
+            Transform transform = entity.GetComponent<Transform>();
+            //Get the world position from the transform.
+            Vec2 pos = transform.GetWorldPosition();
+            //Move the object along the x at a certain speed multiplied by the time between frames for constancy.
+            pos.X += objectMoveSpeed * gameTime.elapsedTime.AsSeconds();
+            //Reapply the position back to the transform.
+            transform.LocalPosition = pos;
+        }
     }
 }
 ```
