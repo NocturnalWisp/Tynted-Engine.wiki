@@ -41,7 +41,60 @@ The scene has the 3 main functions the game has, that is Initialize, Update, and
 3. variables - This argument is used only if the isPath argument is true; you can set it to null otherwise. This is where you set the variables that the json can utilize with the "@" sign. You will find out more about it below.
 
 ### Json Scenes
+The best way to start using json files to create a scene is to see an example:
+```json
+{
+    "version": 0.1,
+    "name": "Demo",
 
+    "entities": [
+        {
+            "name": "Test",
+            "tag": "",
+            "components": {
+                "Transform": [ "@pos", 0, "@scale" ]
+            }
+        },
+        {
+            "name": "Player",
+            "tag": "Player",
+            "components": {
+                "Transform": [ "@playerPos", 0, "@playerScale" ],
+                "SpriteRenderee": [ "@playerTexture" ]
+            }
+        },
+        {
+            "name": "Fsh",
+            "tag": "",
+            "template": {
+                "name": "Sprite",
+                "args": [ "@fshTexture" ]
+            }
+        },
+        {
+            "name": "Player Clone",
+            "tag": "Player",
+            "clone": "Player"
+        }
+    ]
+}
+```
+So what is happening here starts with three important tags: version, name, and entities. Each of these tags help to make up the scene.
+* version - the version of the json file, and the engine will determine what values should be in it based on the version of the file, and the engine.
+* name - pretty obvious.
+* entities - The list of entities the scene has.
+
+entities, as said previously, is an array of all the entities you would would like to add to the scene. Arrays in json are denoted by "[]" square brackets. Each entity has two important tags, and one optional.
+* name - The name of the entity.
+* tag - the tag you would like to assign to an entity. Empty for none.
+Choices:
+* components - This is for specifying which components you would like the entity to start with.
+    * components array - specify comma separated arrays which have a name tag as the key, (the name of the component case-sensitive) and an array of parameters.
+    * parameters - this array is a list of values of various types that the component accepts in it's constructor. You can have strings, numbers, and **variables**. Variables are very important for objects, because you cannot place them in the Json. You define variables when you create the scene in the variables parameter.
+* [template](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Entity-Creation-and-Implementation) - This is for creating an entity from a pre-made template.
+    * name - The name of the template to create from. (look at the link above for specifics) If this is invalid, it won't create an entity.
+    * args - This is the specific arguments the template takes in, also look at the link above.
+* clone - This clones an object in the scene referenced by its name.
 
 # [Scene Manager](https://github.com/NocturnalWisp/Tynted-Engine/wiki/SceneManager-Class)
 In order to actually use a scene, you need to load it into the SceneManager. The SceneManager controls every single scene in various ways. 
