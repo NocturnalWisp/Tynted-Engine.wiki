@@ -79,7 +79,7 @@ The best way to start using json files to create a scene is to see an example:
     ]
 }
 ```
-So what is happening here starts with three important tags: version, name, and entities. Each of these tags help to make up the scene.
+So there are many things happening here, but there are three main important tags you should pay attention to: version, name, and entities. Each of these tags help to make up the scene.
 * version - the version of the json file, and the engine will determine what values should be in it based on the version of the file, and the engine.
 * name - pretty obvious.
 * entities - The list of entities the scene has.
