@@ -10,3 +10,16 @@ public class YourGameName : Game
 
 }
 ```
+
+## Overridables
+Now you can override the three main functions.
+```csharp
+public class YourGameName : Game
+{
+<blockquote>
+    public YourGameName(GameOptions options) : base(options) { }
+
+    public 
+</blockquote>
+}
+```
