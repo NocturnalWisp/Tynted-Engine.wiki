@@ -103,4 +103,12 @@ In order to actually use a scene, you need to load it into the SceneManager. The
 The one abstract principle of the SceneManager is the "static scene." The static scene is basically one scene that runs in the background at all points in time that the game is running. All entities that are created without the scene name specified are placed in this "scene." This "scene" is never destroyed, and you can think of it as persistent entities when scenes are destroyed or moved around.
 
 ### Functions
-
+There are a couple functions to be able to load, unload, and work with scenes:
+* LoadScene - Accepts a scene and loads it, this also unloads every other scene.
+* LoadSceneOnTop - Accepts a scene and loads it, but also keeps all other scenes loaded.
+* UnloadScene - Accepts either a scene object, or a scene name and looks for it to unload it.
+* UnloadAllScenes - Unloads all the scenes.
+* PauseScene - Prevents all systems from running on any entities in that scene.
+* ResumeScene - Resumes any running in that scene.
+* SceneExists - returns if the scene is loaded.
+* GetSceneByName - returns a scene object by its name.
