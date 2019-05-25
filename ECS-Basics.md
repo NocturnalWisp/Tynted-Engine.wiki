@@ -12,4 +12,4 @@ Systems are the real meat of the algorithm. Systems control a collection, or eve
 
 
 # Summary
-Now with the basics in mind, combining these topics together to create a fluent working engine took time and energy. To start understanding these topics may take even longer. The abstract nature of this implementation takes time to learn, but once understood, there is a large chance that this engine can be faster for game creation because of it's basic nature. Take a look through the rest of the wiki to learn how Tynted Engine implements this technique, and how you can utilize it.
+Now with the basics in mind, combining these topics together to create a fluent working engine took time and energy. To start understanding these topics will probably not take you as long, but it's not the easiest concept. The abstract nature of this implementation takes time to learn, but once understood, there is a large chance that this engine can be faster for game creation because of its functional nature. Take a look through the rest of the wiki to learn how Tynted Engine implements this technique, and how you can utilize it.
