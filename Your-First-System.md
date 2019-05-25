@@ -73,5 +73,28 @@ public class MovingObjectSystem : System
 }
 ```
 
+# Making It Work
+So now that we have the basic shell, we should probably do something with it, so I am using various tools at my disposal to alter the transforms of the entities that we have received. (Behind the scenes, the system is actually calling GetComponentEntityActiveList which is returning those it needs.) I am also removing the useless overrides.
+```csharp
+using Tynted;
+using Tynted.SFML.Graphics;
+using Transform = Components.Transform;
+
+[GetComponents(typeof(Components.Transform))]
+public class MovingObjectSystem : System
+    private float objectMoveSpeed;
+
+    public override void Initialize()
+    {
+	objectMoveSpeed = 50.0f;
+    }
+
+    public override void Update(GameTime gameTime)
+    {
+        
+    }
+}
+```
+
 # Congradulations
 And there you have it, your first system. That wasn't so hard was it? Now head on over to making your own [Component](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-Component).
