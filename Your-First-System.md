@@ -111,5 +111,11 @@ public class MovingObjectSystem : System
 }
 ```
 
+# Connecting It
+Last but not least, we need to inform the game of the new system. Place this in the games Initialize function:
+```csharp
+ECSManager.AddSystem(typeof(MovingObjectSystem));
+```
+
 # Congradulations
 And there you have it, your first system. That wasn't so hard was it? Now head on over to making your own [Component](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-Component).
