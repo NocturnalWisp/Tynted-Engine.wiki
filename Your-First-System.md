@@ -101,7 +101,8 @@ public class MovingObjectSystem : System
             Transform transform = entity.GetComponent<Transform>();
             //Get the world position from the transform.
             Vec2 pos = transform.GetWorldPosition();
-            //Move the object along the x at a certain speed multiplied by the time between frames for constancy.
+            //Move the object along the x at a certain speed multiplied by the 
+            //time between frames for constancy.
             pos.X += objectMoveSpeed * gameTime.elapsedTime.AsSeconds();
             //Reapply the position back to the transform.
             transform.LocalPosition = pos;
