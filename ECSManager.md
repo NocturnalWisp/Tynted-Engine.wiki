@@ -5,10 +5,10 @@ The ECSManager is the most important class in Tynted Engine. It contains static 
 There are many different functions that are part of this class, but there are some main ones that should be gone over:
 * AddSystem - Places a system into Tynted Engine so it can be utilized whenever it is needed.
 * AddComponent - Much like the AddSystem, it differs in how it adds a component that can be added to entities.
-Entity Specific
+Entity Specific  
 * **CreateEntity** - Creates a new entity.
 * DeleteEntity - Deletes an entity.
-Components
+Components  
 * GetComponentEntityActiveList - This return an [EntityComponent](https://github.com/NocturnalWisp/Tynted-Engine/wiki/EntityComponent-Struct) list of all the entity-component pairs that are currently active and in an active scene.
 * GetComponentEntityList - Like the previous, but returns all entity-components active or not.
 * **AddEntityComponent** - Adds a new component to the entity of the specified type.
@@ -16,7 +16,7 @@ Components
 * RemoveEntityComponent - Removes a component from an entity.
 * SetEntityComponent - Sets the component the entity has to the specified component.
 * GetEntityComponents - Gets all the components on an entity
-Events
+Events  
 * CreateEvent[1arg,2arg] - Creates a new [TyntedEvent](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Tynted-Events-Classes)
 * SubscribeEvent - Subscribes an [action](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Tynted-Engine-Actions-Reference) to the event by name.
 * UnSubscribeEvent - Unsubscribes an action from the specified event.
