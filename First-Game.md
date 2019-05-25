@@ -16,7 +16,7 @@ Now you can override the three main functions.
 ```csharp
 public class YourGameName : Game
 {
-> public YourGameName(GameOptions options) : base(options) { }
+> `public YourGameName(GameOptions options) : base(options) { }`
 
     public 
 }
