@@ -8,9 +8,7 @@ using Tynted;
 
 public class YourGameName : Game
 {
-```
-> public YourGameName(GameOptions options) : base(options) { }
-```csharp
+    public YourGameName(GameOptions options) : base(options) { }
 }
 ```
 
