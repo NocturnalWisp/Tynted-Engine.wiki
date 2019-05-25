@@ -4,7 +4,7 @@ So, hopefully you have a good grasp upon the way the Game and Scenes work. As a 
 ## Creating the Game Class
 This is fairly easy. Just start off by creating a new class that inherits from game.
 ```csharp
-include Tynted;
+using Tynted;
 
 public class YourGameName : Game
 {
@@ -16,8 +16,8 @@ public class YourGameName : Game
 ## Overridables
 Now you can override the three main functions.
 ```csharp
-include Tynted;
-include Tynted.SFML.Graphics;
+using Tynted;
+using Tynted.SFML.Graphics;
 
 public class YourGameName : Game
 {
@@ -37,5 +37,15 @@ public class YourGameName : Game
     {
         
     }
+}
+```
+
+## Connecting With the Program
+Now that the game class is "complete," we can head over to the Program.cs and update it to actually run the game.
+Insert this into the main function:
+```csharp
+using (Game game = new YourGameName(GameOptions.Default))
+{
+    game.Run();
 }
 ```
