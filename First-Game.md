@@ -56,17 +56,21 @@ public class YourGameName : Game
         //Create the entity.
         ECSManager.CreateEntity("Test1");
         
-        //Add Components to the entity.
+        //Make sure you have a texture in your /Res/ folder
+        var texture = new Texture("Res/img.png");
+        
+        //Add Components to the entity "Test1".
         ECSManager.RegisterEntityComponents(new List<EntityComponentIdentifier>()
         {
             new EntityComponentIdentifier("Test1", new Transform(new Vec2(200, 200)))
+            new EntityComponentIdentifier("Test1", new SpriteRenderee(texture))
         });
     }
 }
 ```
 
 ## Connecting With the Program
-Now that the game class is "complete," we can head over to the Program.cs and update it to actually run the game.
+Now that the game class is complete, we can head over to the Program.cs and update it to actually run the game.
 ```csharp
 using Tynted;
 
