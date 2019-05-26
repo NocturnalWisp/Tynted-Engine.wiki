@@ -62,7 +62,7 @@ public class YourGameName : Game
         //Add Components to the entity "Test1".
         ECSManager.RegisterEntityComponents(new List<EntityComponentIdentifier>()
         {
-            new EntityComponentIdentifier("Test1", new Transform(new Vec2(200, 200)))
+            new EntityComponentIdentifier("Test1", new Transform(new Vec2(200, 200))),
             new EntityComponentIdentifier("Test1", new SpriteRenderee(texture))
         });
     }
