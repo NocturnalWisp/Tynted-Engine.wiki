@@ -87,5 +87,5 @@ class Program
 ```
 
 ## Congratulations
-You have completed the first part!
+You have completed the first part! You should now be able to run it, and see your image on the screen.
 Check out how to create your own [systems](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-System).
