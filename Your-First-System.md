@@ -112,10 +112,37 @@ public class MovingObjectSystem : System
 ```
 
 # Connecting It
-Last but not least, we need to inform the game of the new system. Place this in the games Initialize function:
+Last but not least, we need to inform the game of the new system. Update 
 ```csharp
-ECSManager.AddSystem(typeof(MovingObjectSystem));
+using Tynted;
+using Tynted.Components;
+using Tynted.SFML.Graphics;
+using Box2DNet.Common;
+
+public class YourGameName : Game
+{
+    public YourGameName(GameOptions options) : base(options) { }
+
+    public override void Initialize()
+    {
+        //IMPORTANT!!!! ADD SYSTEM HERE.
+        ECSManager.AddSystem(typeof(MovingObjectSystem));
+        
+        //Create the entity.
+        ECSManager.CreateEntity("Test1");
+        
+        //Make sure you have a texture in your /Res/ folder
+        var texture = new Texture("Res/img.png");
+        
+        //Add Components to the entity "Test1".
+        ECSManager.RegisterEntityComponents(new List<EntityComponentIdentifier>()
+        {
+            new EntityComponentIdentifier("Test1", new Transform(new Vec2(200, 200))),
+            new EntityComponentIdentifier("Test1", new SpriteRenderee(texture))
+        });
+    }
+}
 ```
 
-# Congradulations
-And there you have it, your first system. That wasn't so hard was it? Now head on over to making your own [Component](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-Component).
+# Congratulations
+And there you have it, your first system. That wasn't so hard was it? You can now go run it, and your image should move on the X axis. Now you can head on over to making your own [Component](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-Component).
