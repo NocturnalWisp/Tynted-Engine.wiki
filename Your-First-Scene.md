@@ -9,7 +9,7 @@ Make sure you have a resource path that you can access in visual studio or whate
 
 ## Another Shell
 Just like the previous tutorials, the scene file has a shell you must adhere to. This is the format:
-```
+```csharp
 {
     //Your version of the scene here. 
     //The current version can be found at the scene implementation link above.
