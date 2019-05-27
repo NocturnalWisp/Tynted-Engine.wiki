@@ -162,4 +162,4 @@ public class YourGameName : Game
 ```
 
 ## Congratulations
-You have now created and loaded your first scene! You have completed all the tutorials. Yo ucan now go off and create or game, or if you are still struggling, check out the [examples](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Examples).
+You have now created and loaded your first scene! You have completed all the tutorials. You can now go off and create or game, or if you are still struggling, check out the [examples](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Examples).
