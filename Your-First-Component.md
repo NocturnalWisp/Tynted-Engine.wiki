@@ -111,4 +111,4 @@ public class YourGameName : Game
 ```
 
 ## Congratulations
-You've just created your first component! You should be able to run the game and see in the console that it is printing the health of the test entity. You can now use this component with a system to do whatever you like, in this case, maybe a collision system.
+You've just created your first component! You should be able to run the game and see in the console that it is printing the health of the test entity. You can now use this component with a system to do whatever you like, in this case, maybe a collision system. You can now move on with this and create a [scene](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-Scene).
