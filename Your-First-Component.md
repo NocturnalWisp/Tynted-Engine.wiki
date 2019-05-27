@@ -81,7 +81,6 @@ public class YourGameName : Game
     public override void Initialize()
     {
         ECSManager.AddSystem(typeof(MovingObjectSystem));
-        //IMPORTANT!!!! ADD Component HERE.
         ECSManager.AddComponent(typeof(Health));
         
         //Create the entity.
