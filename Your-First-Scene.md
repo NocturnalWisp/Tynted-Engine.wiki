@@ -23,7 +23,7 @@ Just like the previous tutorials, the scene file has a shell you must adhere to.
 
 ## Creating entities
 So now that we have the shell, you can see that we have an entities table. This table we can populate with various entities in the scene. For this tutorial, we will just be recreating the entity we created in the game class, but within this scene file. Make sure in the json file properties for visual studio, you set the "Copy to Output Directory" to "Always Copy," or "Copy if Newer."
-```
+```csharp
 {
     //Your version of the scene here. 
     //The current version can be found at the scene implementation link above.
