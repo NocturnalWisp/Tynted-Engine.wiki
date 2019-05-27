@@ -11,11 +11,10 @@ Make sure you have a resource path that you can access in visual studio or whate
 Just like the previous tutorials, the scene file has a shell you must adhere to. This is the format:
 ```json
 {
-    //Your version of the scene here. The current version can be found at the scene implementation link above.
-    "version":0.1,
-    "name":"sceneName"
-    "entities":
-    [
+    /*Your version of the scene here. The current version can be found at the scene implementation link above.*/
+    "version": 0.1,
+    "name": "sceneName"
+    "entities": [
 
     ]
 }
