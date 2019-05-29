@@ -1,1 +1,1 @@
-h
+Entity Management is done using most of the available functions with the ECSManager class. Check out the API for the [ECSManager](), and the [tutorials](https://github.com/NocturnalWisp/Tynted-Engine/wiki/First-Game) involving such uses.
