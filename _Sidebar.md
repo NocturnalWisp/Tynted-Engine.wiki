@@ -6,7 +6,7 @@
     1. [Compiling From Source](https://github.com/rogersteve97/Tynted-Engine/wiki/Compiling-From-Source)
     2. [Creating a Project](https://github.com/rogersteve97/Tynted-Engine/wiki/Setting-Up)
 
-<p align="center"># **API**</p>
+<h1 align="center"><b>API</b></p>
 
 * [ECSManager](https://github.com/NocturnalWisp/Tynted-Engine/wiki/ECSManager-Reference)
 * [Game Class](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Game-Class)
