@@ -6,9 +6,9 @@
     1. [Compiling From Source](https://github.com/rogersteve97/Tynted-Engine/wiki/Compiling-From-Source)
     2. [Creating a Project](https://github.com/rogersteve97/Tynted-Engine/wiki/Setting-Up)
 
-<h1 align="center"><b>API</b></h1>
 <details>
 <summary>
+<b>API</b>
 </summary>
 <pre>
 <ul>
