@@ -1,4 +1,4 @@
-# getting Started
+# Getting Started
 
 There are three main ways to create an entity:
 * Create from scratch without any components.
