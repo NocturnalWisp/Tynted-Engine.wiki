@@ -1,4 +1,6 @@
-<p><img width=256 height=256 src="https://github.com/NocturnalWisp/TyntedWikiResources/blob/master/TyntedLogo_medium.png" alt="Tynted Logo" style="float:left;"></p> Welcome to the Tynted-Engine wiki!
+<p><img width=256 height=256 src="https://github.com/NocturnalWisp/TyntedWikiResources/blob/master/TyntedLogo_medium.png" alt="Tynted Logo"></p> 
+
+Welcome to the Tynted-Engine wiki!
 
 There is much for you to learn whether through the API, Docs, or even the examples. I hope you find what you are looking for!
 
