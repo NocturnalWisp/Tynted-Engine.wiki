@@ -8,7 +8,7 @@
 
 <details>
 <summary>
-<b>API</b>
+<h1><b>API</b></h1>
 </summary>
 <pre>
 <ul>
