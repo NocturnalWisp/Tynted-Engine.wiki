@@ -7,25 +7,45 @@
     2. [Creating a Project](https://github.com/rogersteve97/Tynted-Engine/wiki/Setting-Up)
 
 <h1 align="center"><b>API</b></h1>
-
-* [ECSManager](https://github.com/NocturnalWisp/Tynted-Engine/wiki/ECSManager-Reference)
-* [Game Class](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Game-Class)
-* [SceneManager Class](https://github.com/NocturnalWisp/Tynted-Engine/wiki/SceneManager-Class)
-  * [Scene Class](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Scene-Class)
-* [Entity Class](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Entity-Class)
-  * [EntityData struct](https://github.com/NocturnalWisp/Tynted-Engine/wiki/EntityData-Struct)
-* [Component Class](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Component-Class)
-  * [IComponent interface](https://github.com/NocturnalWisp/Tynted-Engine/wiki/IComponent-Interface)
-  * [EntityComponent struct](https://github.com/NocturnalWisp/Tynted-Engine/wiki/EntityComponent-Struct)
-  * [EntityComponentIdentifier struct](https://github.com/NocturnalWisp/Tynted-Engine/wiki/EntityComponentIdentifier-Struct)
-* [System Class](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Class)
-  * [System Attributes](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes-Reference)
-* Events
-  * [Actions](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Tynted-Engine-Actions-Reference)
-  * [TyntedEvents Classes](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Tynted-Events-Classes)
-* [InputManager Class](https://github.com/NocturnalWisp/Tynted-Engine/wiki/InputManager-Class)
-  * [KeyBinding Class](https://github.com/NocturnalWisp/Tynted-Engine/wiki/KeyBinding-Class)
-* [Util namespace](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Util-Functions)
+<details>
+<summary>
+</summary>
+<pre>
+<ul>
+<li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/ECSManager-Reference>ECSManager</a></li>
+<li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/Game-Class>Game Class</a></li>
+<li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/SceneManager-Class>SceneManager Class</a></li>
+<ul>
+  <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/Scene-Class>Scene Class</a></li>
+</ul>
+<li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/Entity-Class>Entity Class</a></li>
+<ul>
+  <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/EntityData-Struct>EntityData Struct</a></li>
+</ul>
+<li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/Component-Class>Component Class</a></li>
+<ul>
+  <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/IComponent-Interface>IComponent Interface</a></li>
+  <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/EntityComponent-Struct>EntityComponent Struct</a></li>
+  <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/EntityComponentIdentifier-Struct>EntityComponentIdentifier Struct</a></li>
+</ul>
+<li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Class>System Class</a></li>
+<ul>
+  <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes-Reference>System Attributes</a></li>
+</ul>
+<li>Events</li>
+<ul>
+  <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/Tynted-Engine-Actions-Reference>Actions</a></li>
+  <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/Tynted-Events-Classes>Tynted Events Classes</a></li>
+</ul>
+<li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/InputManager-Class>InputManager Class</a></li>
+<ul>
+  <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/KeyBinding-Class>KeyBindingClass</a></li>
+</ul>
+<li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/AudioManager-Class>AudioManager Class</a></li>
+<li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/Util-Functions>Util Namespace</a></li>
+</ul>
+</pre>
+</details>
 
 <h1 align="center"><b>Docs</b></h1>
 
