@@ -1,4 +1,4 @@
-[[https://github.com/rogersteve97/TyntedWikiResources/blob/master/TyntedLogo.png|alt="Tynted Logo"]]
+[[https://github.com/rogersteve97/TyntedWikiResources/blob/master/TyntedLogo_medium.png|alt="Tynted Logo"]]
 
 Welcome to the Tynted-Engine wiki!
 
