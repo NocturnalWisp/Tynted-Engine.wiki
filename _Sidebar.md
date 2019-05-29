@@ -1,4 +1,4 @@
-<img style="margin-left:50px" src="https://github.com/NocturnalWisp/TyntedWikiResources/blob/master/TyntedLogo_small.png">  
+<img style="margin-left:50px;" src="https://github.com/NocturnalWisp/TyntedWikiResources/blob/master/TyntedLogo_small.png">  
 
 # **Getting Started**
 
