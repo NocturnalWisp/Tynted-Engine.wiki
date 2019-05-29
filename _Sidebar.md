@@ -1,4 +1,4 @@
-[[https://github.com/NocturnalWisp/TyntedWikiResources/blob/master/TyntedLogo_small.png|alt="Tynted Logo"|width=20]] 
+<img align="left" width="100" height="100" src="https://github.com/NocturnalWisp/TyntedWikiResources/blob/master/TyntedLogo_small.png">
 # **Getting Started**
 
 1. [Home](https://github.com/rogersteve97/Tynted-Engine/wiki)
