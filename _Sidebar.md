@@ -61,7 +61,7 @@
 * [Your First Scene](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-Scene)
 
 ## Entities
-* [Creation and Implementation](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Entity-Creation-and-Implementation)
+* [Creation](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Entity-Creation)
 * [Management](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Entity-Management)
 ## Components
 * [Creating New Components](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Component-Creation)
