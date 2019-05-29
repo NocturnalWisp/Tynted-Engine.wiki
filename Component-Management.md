@@ -13,4 +13,4 @@ ECSManager.RemoveComponent<ComponentType>();
 
 ### Utilizing
 Components are utilized on entities and systems. You can take a look at the API for usage information. [ECSManager](https://github.com/NocturnalWisp/Tynted-Engine/wiki/ECSManager-Reference). [System Attributes](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes-Reference).
-Also Check out the tutorials for more information on actually applying these principles. [System](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-System). [Entities and Registering Components](https://github.com/NocturnalWisp/Tynted-Engine/wiki/First-Game)
+Also Check out the tutorials for more information on actually applying these principles. [System](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-System). [Entities and Registering Components](https://github.com/NocturnalWisp/Tynted-Engine/wiki/First-Game).
