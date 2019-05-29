@@ -1,4 +1,4 @@
-<p align="center"><img width=75 height=75 src="https://github.com/NocturnalWisp/TyntedWikiResources/blob/master/TyntedLogo_small.png"></p>  
+<p align="center"><img width=75 height=75 src="https://github.com/NocturnalWisp/TyntedWikiResources/blob/master/TyntedLogo_medium.png"></p>  
 
 <h1 align="center"><b>Getting Started</b></h1>
 
