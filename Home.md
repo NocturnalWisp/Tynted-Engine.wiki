@@ -1,4 +1,4 @@
-<p style="float:left;"><img width=256 height=256 src="https://github.com/NocturnalWisp/TyntedWikiResources/blob/master/TyntedLogo_medium.png" alt="Tynted Logo"></p>
+<p><img width=256 height=256 src="https://github.com/NocturnalWisp/TyntedWikiResources/blob/master/TyntedLogo_medium.png" alt="Tynted Logo" style="float:left;"></p>
 
 Welcome to the Tynted-Engine wiki!
 
