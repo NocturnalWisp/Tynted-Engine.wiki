@@ -1,6 +1,6 @@
 <p align="center"><img width=75 height=75 src="https://github.com/NocturnalWisp/TyntedWikiResources/blob/master/TyntedLogo_small.png"></p>  
 
-# **Getting Started**
+<h1 align="center"><b>Getting Started</b></h1>
 
 1. [Home](https://github.com/rogersteve97/Tynted-Engine/wiki)
     1. [Compiling From Source](https://github.com/rogersteve97/Tynted-Engine/wiki/Compiling-From-Source)
@@ -27,7 +27,7 @@
   * [KeyBinding Class](https://github.com/NocturnalWisp/Tynted-Engine/wiki/KeyBinding-Class)
 * [Util namespace](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Util-Functions)
 
-# **Docs**
+<h1 align="center"><b>Docs</b></h1>
 
 ## [Theory](https://github.com/rogersteve97/Tynted-Engine/wiki/Theory)
 * [ECS Basics](https://github.com/rogersteve97/Tynted-Engine/wiki/ECS-Basics)
@@ -57,6 +57,6 @@
 **[Audio](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Audio)**  
 **[Physics](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Physics)**
 
-# **[Examples](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Examples)**
+<h1 align="center"><b><a href="https://github.com/NocturnalWisp/Tynted-Engine/wiki/Examples">Examples</a></b></h1>
 
 * 
