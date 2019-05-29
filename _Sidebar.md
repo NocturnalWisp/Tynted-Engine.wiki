@@ -1,4 +1,5 @@
-[[https://github.com/NocturnalWisp/TyntedWikiResources/blob/master/TyntedLogo_small.png|alt="Tynted Logo"]] # **Getting Started**
+[[https://github.com/NocturnalWisp/TyntedWikiResources/blob/master/TyntedLogo_small.png|alt="Tynted Logo"|width=20]] 
+# **Getting Started**
 
 1. [Home](https://github.com/rogersteve97/Tynted-Engine/wiki)
     1. [Compiling From Source](https://github.com/rogersteve97/Tynted-Engine/wiki/Compiling-From-Source)
