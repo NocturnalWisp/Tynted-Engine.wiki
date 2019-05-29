@@ -63,13 +63,13 @@
 ## Entities
 * [Creation](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Entity-Creation)
 * [Management](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Entity-Management)
+
 ## Components
-* [Creating New Components](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Component-Creation)
-* [Adding and Removing](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Component-Management)
+* [Management](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Component-Management)
 * [Engine Provided Components](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Engine-Provided-Components)
+
 ## Systems
-* [Creating new Systems](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Creation)
-* [Adding and Removing](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Management)
+* [Management](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Management)
 * [Attributes](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes)
 * [Events](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Events)
 
