@@ -90,7 +90,7 @@ entities, as said previously, is an array of all the entities you would would li
 Choices:
 * components - This is for specifying which components you would like the entity to start with.
     * components array - specify comma separated arrays which have a name tag as the key, (the name of the component case-sensitive) and an array of parameters.
-    * parameters - this array is a list of values of various types that the component accepts in it's constructor. You can have strings, numbers, and **variables**. Variables are very important for objects, because you cannot place them in the Json. You define variables when you create the scene in the variables parameter.
+    * parameters - this array is a list of values of various types that the component accepts in it's constructor. You can have strings, numbers, and **variables**. Variables are very important for objects, because you cannot place them in the Json. You define variables when you create the scene in the variables parameter. _One drawback of using this in a scene, is you must specify all the arguments including the optional ones, otherwise you will get a Could not create entity with component error._
 * [template](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Entity-Creation-and-Implementation) - This is for creating an entity from a pre-made template.
     * name - The name of the template to create from. (look at the link above for specifics) If this is invalid, it won't create an entity.
     * args - This is the specific arguments the template takes in, also look at the link above.
