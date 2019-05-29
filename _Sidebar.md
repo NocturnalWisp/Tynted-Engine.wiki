@@ -38,7 +38,7 @@
 * [Your First Component](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-Component)
 * [Your First Scene](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-Scene)
 
-<p><span style="color:blue"><a href="https://github.com/NocturnalWisp/Tynted-Engine/wiki/ECSManager">ECS Manager</a></span></p>  
+<p align:"center"><a href="https://github.com/NocturnalWisp/Tynted-Engine/wiki/ECSManager">ECS Manager</a></p>  
 
 ## Entities
 * [Creation and Implementation](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Entity-Creation-and-Implementation)
