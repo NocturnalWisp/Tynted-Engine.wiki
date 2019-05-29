@@ -33,12 +33,12 @@
 * [ECS Basics](https://github.com/rogersteve97/Tynted-Engine/wiki/ECS-Basics)
 * [Game and Scenes](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Games-and-Scenes)
 
+<h3 align="center"><a href="https://github.com/NocturnalWisp/Tynted-Engine/wiki/ECSManager">ECS Manager</a></h3>  
+
 ## **[Your First Game](https://github.com/NocturnalWisp/Tynted-Engine/wiki/First-Game)**
 * [Your First System](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-System)
 * [Your First Component](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-Component)
 * [Your First Scene](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-Scene)
-
-<h3 align="center"><a href="https://github.com/NocturnalWisp/Tynted-Engine/wiki/ECSManager">ECS Manager</a></h3>  
 
 ## Entities
 * [Creation and Implementation](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Entity-Creation-and-Implementation)
