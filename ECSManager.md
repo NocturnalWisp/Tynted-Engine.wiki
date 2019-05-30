@@ -16,7 +16,6 @@ Components
 * **AddEntityComponent** - Adds a new component to the entity of the specified type.
 * RegisterEntityComponents - Takes in a list of [Entity-Component Identifiers](https://github.com/NocturnalWisp/Tynted-Engine/wiki/EntityComponentIdentifier-Struct) to add components in batch.
 * RemoveEntityComponent - Removes a component from an entity.
-* SetEntityComponent - Sets the component the entity has to the specified component.
 * GetEntityComponents - Gets all the components on an entity
 
 Events  
