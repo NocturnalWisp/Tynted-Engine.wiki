@@ -1,5 +1,5 @@
 # Getting Started
-The audio manager is helpful if you are attempting to play sound or music to the users audio devices. The manager is actually quite simple. There are more functions then listed here, you can access them in the [api](https://github.com/NocturnalWisp/Tynted-Engine/wiki/AudioManager-Class).
+To handle audio in Tynted Engine, you need to use the Audio Manager class. The manager is actually quite simple. There are more functions then listed here, you can access them in the [api](https://github.com/NocturnalWisp/Tynted-Engine/wiki/AudioManager-Class).
 
 ### Loading
 To load an audio file into memory you utilize one function called LoadAudio. Do this inside your games initialize method.
