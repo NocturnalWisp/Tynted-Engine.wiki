@@ -219,3 +219,22 @@ GetEntityComponents(string entityName)
 * List<IComponent> - All the components on the entity.
 
 # Events
+These help to create and control events for systems.
+
+## Create Event
+
+
+
+## Create Event 1 Arg
+
+
+
+## Create Event 2 Arg
+
+
+
+## Subscribe Event
+
+
+
+## Un Subscribe Event
