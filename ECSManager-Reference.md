@@ -49,7 +49,7 @@ RemoveComponent<T>() where T : IComponent
 **Vars**
 * T - System Type
 
-#Entity Utility Functions
+# Entity Utility Functions
 Used to alter entities and their components.
 
 ## 
