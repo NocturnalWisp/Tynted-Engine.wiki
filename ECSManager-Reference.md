@@ -326,7 +326,7 @@ UnSubscribeEvent(string name, EngineAction action)
 * action - The action to remove the event caller from.
 
 
-## Un-Subscribe Event 1 Arg
+## Un-Subscribe Event
 **Summary**  
 Un-Subscribes from an event with one argument.
 
@@ -340,7 +340,7 @@ UnSubscribeEvent(string name, EngineAction<object> action)
 * action - The action to remove the event caller from.
 
 
-## Un-Subscribe Event 2 Arg
+## Un-Subscribe Event
 **Summary**  
 Un-Subscribes from an event with two arguments.
 
