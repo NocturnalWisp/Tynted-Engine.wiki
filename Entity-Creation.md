@@ -19,13 +19,13 @@ For template entities, you do not use the ECSEngine static class, instead you us
 
 ```csharp
 //With no components. (The same as calling ECSManager.CreateEntity)
-Entity.CreateEmpty(name, tag, scene);
+Entity.CreateEmpty(name, tag(optional), scene(optional));
 
 //With a transform component.
-Entity.CreateTransform(name, tag, scene);
+Entity.CreateTransform(name, tag(optional), scene(optional));
 
 //As a sprite (SpriteRenderee, Transform)
-Entity.CreateSprite(name, tag, scene, texture);
+Entity.CreateSprite(name, texture, tag(optional), scene(optional));
 ```
 
 ### Cloning
