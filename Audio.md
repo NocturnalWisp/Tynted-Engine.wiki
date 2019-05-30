@@ -7,8 +7,7 @@ To load an audio file into memory you utilize one function called LoadAudio. Do 
 //audioName is the name of the audio when you attempt to access it.
 //short is a boolean to define if it is a short piece that can be played off the ram, 
 //    otherwise it is streamed from the file.
-//loop is a boolean to determine if it should loop or not.
-AudioManager.LoadAudio(filePathWithExtension, audioName, short, loop);
+AudioManager.LoadAudio(filePathWithExtension, audioName, short);
 ```
 
 ### Playing and Pausing
