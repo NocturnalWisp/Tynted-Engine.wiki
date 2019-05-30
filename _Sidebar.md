@@ -75,7 +75,6 @@
 
 **[Input](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Input)**  
 **[Audio](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Audio)**  
-**[Physics](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Physics)**
 
 <h1 align="center"><b><a href="https://github.com/NocturnalWisp/Tynted-Engine/wiki/Examples">Examples</a></b></h1>
 
