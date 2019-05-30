@@ -176,20 +176,6 @@ GetEntityComponent<T>(string entityName) where T : IComponent
 * IComponent - The component if found.
 
 
-## Set Entity Component
-**Summary**  
-Sets the entities component.
-
-**Implementation**
-```csharp
-SetEntityComponent(string entityName, IComponent component)
-```
-
-**Vars**
-* entityName - Name of the entity.
-* component - The component to change to.
-
-
 ## Remove All Entity Components
 **Summary**  
 Adds the component to the entity.
