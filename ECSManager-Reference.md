@@ -1,7 +1,7 @@
 # System and Component Utility Functions
 These are used for adding or removing systems and components.
 
-## Add System
+### Add System
 **Summary**  
 Adds a system to be run by the manager.
 
@@ -13,7 +13,7 @@ AddSystem<T>() where T : System
 **Vars**
 * T - System Type
 
-## Remove System
+### Remove System
 **Summary**  
 Removes a system from the manager.
 
@@ -25,7 +25,7 @@ RemoveSystem<T>() where T : System
 **Vars**
 * T - System Type
 
-## Add Component
+### Add Component
 **Summary**  
 Adds a component to be held by the manager.
 
@@ -37,7 +37,7 @@ AddComponent<T>() where T : IComponent
 **Vars**
 * T - IComponent Type
 
-## Remove Component
+### Remove Component
 **Summary**  
 Removes a component from the manager.
 
