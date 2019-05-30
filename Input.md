@@ -29,5 +29,11 @@ if (InputManager.GetBinding(mapName).JustPressed)
 }
 ```
 
+### Removing an Input Mapping
+Use the RemoveBinding method to attain this:
+```csharp
+InputManager.RemoveBinding(mappingName);
+```
+
 # Conclusion
 Input is a big part of games, and this class will help you to quickly accept input from the user.
