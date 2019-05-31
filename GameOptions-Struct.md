@@ -2,11 +2,6 @@
 **Summary**
 Returns the default game options.
 
-**Implementation**
-```csharp
-GameOptions.Default
-```
-
 
 ### forceLimit (field)
 **Summary**
