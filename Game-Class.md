@@ -15,7 +15,7 @@ Game(GameOptions options)
 **Summary**
 Begins initializing and running the main game loop.
 
-**Implementation
+**Implementation**
 ```csharp
 Run()
 ```
