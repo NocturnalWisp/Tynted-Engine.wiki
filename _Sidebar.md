@@ -15,7 +15,8 @@
 <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/ECSManager-Reference>ECSManager</a></li>
 <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/Game-Class>Game Class</a></li>
 <ul>
-    <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/GameOptions-Struct>GameOptions Class</a></li>
+    <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/GameOptions-Struct>GameOptions struct</a></li>
+    <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/GameTime-Struct>GameTime struct</a></li>
 </ul>
 <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/SceneManager-Class>SceneManager Class</a></li>
 <ul>
