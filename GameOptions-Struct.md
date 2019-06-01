@@ -1,3 +1,7 @@
+# Usage
+Handles certain aspects of how a game works behind the curtains.
+
+
 ### Default (Property)
 **Summary**
 Returns the default game options.
