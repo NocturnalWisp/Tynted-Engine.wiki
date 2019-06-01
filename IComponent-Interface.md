@@ -1,3 +1,7 @@
+#Usage
+The bases of all components.
+
+
 ### Enabled (Property)
 **Summary**
 Determines if the component is enabled or not.
