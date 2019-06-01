@@ -1,4 +1,5 @@
 # Usage
+A representation of a EntityID to Component relationship.
 
 
 ### Constructor
