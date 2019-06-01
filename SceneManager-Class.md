@@ -1,3 +1,7 @@
+# Usage
+Controls various scene management functions.
+
+
 ### Load Scene
 **Summary**
 Loads a scene from a file to be handled by the game.
