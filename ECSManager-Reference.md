@@ -1,3 +1,6 @@
+# Usage
+The ECSManager is useful for handling various management practices across a game.
+
 # System and Component Utility Functions
 These are used for adding or removing systems and components.
 
