@@ -1,3 +1,7 @@
+# Usage
+A representation of an entity in a class and handling of creating templates or cloning.
+
+
 ### Entity ID (field)
 **Summary**
 An integer representing the entity.
