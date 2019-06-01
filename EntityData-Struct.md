@@ -1,3 +1,7 @@
+# Usage
+Handles the various aspects of an entity.
+
+
 ### Entity ID (Property)
 **Summary**
 The ID of the entity.
