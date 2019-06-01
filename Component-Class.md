@@ -1,3 +1,7 @@
+# Usage
+Holds a list of components of the component type.
+
+
 ### componentType (field)
 **Summary**
 The type of component it is.
