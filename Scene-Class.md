@@ -1,3 +1,7 @@
+# Usage
+Managing creation of a single scene.
+
+
 # Scene Handling
 Handling various aspects of the scene.
 
