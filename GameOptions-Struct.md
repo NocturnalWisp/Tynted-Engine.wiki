@@ -11,4 +11,4 @@ Returns the default game options.
 Forces the game to attempt to stay around 60 fps.
 
 **Type**
-* Boolean
+* bool
