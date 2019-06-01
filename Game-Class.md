@@ -1,3 +1,7 @@
+# Usage
+The game class is the main working function of the program. This is what runs everything.
+
+
 ### Constructor
 **Summary**
 Creates an instance of the game class with the provided game options.
