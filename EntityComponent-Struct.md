@@ -1,3 +1,6 @@
+# Usage
+
+
 ### Constructor
 **Summary**
 Creates a new Entity Component.
