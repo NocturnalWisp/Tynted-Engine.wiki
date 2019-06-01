@@ -1,6 +1,7 @@
 # Usage
 This is used for registering components upon entities in batch. Representation of Entity name to Component relationship.
 
+
 ### name (field)
 **Summary**
 The name of the entity.
