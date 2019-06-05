@@ -45,3 +45,27 @@ public class system : System
 
 **Vars**
 * scenes - Array of scene names.
+
+# Require Tags
+
+
+### tag (Property)
+**Summary**
+A list of all the tags that system looks for on entities.
+
+**Type**
+* string[]
+
+
+### Constructor
+**Summary**
+Adds the attribute to the class.
+
+**Implementation**
+```csharp
+[RequireTags(params string[] tags)]
+public class system : System
+```
+
+**Vars**
+* tags - Array of scene names.
