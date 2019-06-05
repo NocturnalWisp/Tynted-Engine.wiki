@@ -50,3 +50,32 @@ override Draw(RenderWindow renderWindow)
 
 ### Create Events
 **Summary**
+Called after initialize, but before SubscribeEvents is called.
+
+**Implementation**
+```csharp
+override CreateEvents()
+```
+
+
+### Subscribe Events
+**Summary**
+Called after CreateEvents, but before the main loop starts.
+
+**Implementation**
+```csharp
+override SubscribeEvents()
+```
+
+
+### Get Entities
+**Summary**
+Returns a list of all entities the system has access to based off of the attributes the system has and the active entities in active scenes.
+
+**Implementation**
+```csharp
+GetEntities()
+```
+
+**Returns**
+List<Entity> - All the entities the system can grab.
