@@ -1,1 +1,47 @@
-Incomplete
+# Get Components
+
+
+### Types (Property)
+**Summary**
+A list of all the types that system looks for in entity components.
+
+**Type**
+* Type[]
+
+
+### Constructor
+**Summary**
+Adds the attribute to the class.
+
+**Implementation**
+```csharp
+[GetComponents(params Type[] types)]
+public class system : System
+```
+
+**Vars**
+* types - Array of types.
+
+# Require Scenes
+
+
+### scenes (Property)
+**Summary**
+A list of all the scenes that system looks for entities in.
+
+**Type**
+* string[]
+
+
+### Constructor
+**Summary**
+Adds the attribute to the class.
+
+**Implementation**
+```csharp
+[RequireScenes(params string[] scenes)]
+public class system : System
+```
+
+**Vars**
+* scenes - Array of scene names.
