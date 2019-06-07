@@ -38,20 +38,6 @@ GetComponent<T>() where T : IComponent
 **Returns**
 * T - A reference to the component if found.
 
-
-### Set Component
-**Summary**
-Sets the entity component to the given component.
-
-**Implementation**
-```csharp
-SetComponent(IComponent component)
-```
-
-**Vars**
-* component - The new component to place upon the entity.
-
-
 # Entity Templates
 These help to create entities quickly instead of from scratch all the time.
 
