@@ -2,7 +2,7 @@
 Handles various aspects of time for the game.
 
 
-### Elapsed Time
+### ElapsedTime (Property)
 **Summary**  
 The time between frames in an update loop.
 
@@ -10,7 +10,7 @@ The time between frames in an update loop.
 * Time
 
 
-### Total Time
+### TotalTime (Property)
 **Summary**  
 The total time the game has been running.
 
