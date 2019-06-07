@@ -21,19 +21,31 @@ If the scene is paused.
 * bool
 
 
-### Constructor
+### Constructor (by file)
 **Summary**
-Creates a new scene either empty, or by file.
+Creates a new scene by file.
 
 **Implementation**
 ```csharp
-Scene(string scene, bool isPath, Dictionary<string, object> variables)
+Scene(string path, Dictionary<string, object> variables)
 ```
 
 **Vars**
-* scene - Either the new scene name, or the path to a scene "json" file.
-* isPath - Determines if the scene variable is a path or just a name.
+* scene - Path to a scene "json" file.
 * variables - A dictionary of variables used by a scene file. Of no use for an empty scene.
+
+
+### Constructor (empty)
+**Summary**
+Creates a new empty scene.
+
+**Implementation**
+```csharp
+Scene(string scene)
+```
+
+**Vars**
+* scene - The new scene name.
 
 
 # Entity Handling
