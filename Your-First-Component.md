@@ -2,9 +2,9 @@
 You may think that components should go before systems, but not so much. Despite Systems using components, components are just data. You don't need them until you need new raw variables to "attribute" to an entity. Creating a component shell is just about as easy as creating a game or system. For the sake of this example we will be creating a "Health Component." So here we go.
 
 ## Creating the Component class
-Starting of yet again with a simple shell is probably the best way of doing this. Make sure you set it to a struct!
+Starting of yet again with a simple shell is probably the best way of doing this. Make sure you set it to a class!
 ```csharp
-public struct Health : IComponent
+public class Health : IComponent
 {
     public bool Enabled { get; set; }
     public IComponent Clone { get; }
@@ -14,7 +14,7 @@ public struct Health : IComponent
 ## Populating It
 Components often contain different pieces of data to be utilized in systems. It is highly recommended to have a constructor, but no methods. Properties are fine, but try to steer clear of methods as that is the main intention of systems. I've just added 2 variables to be accessed else where, and a constructor.
 ```csharp
-public struct Health : IComponent
+public class Health : IComponent
 {
     public bool Enabled { get; set; }
     public IComponent Clone { get => new Health(health, resistance); }
