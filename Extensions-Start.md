@@ -1,5 +1,7 @@
 # What are they?
-Extensions are incredibly helpful for those who want to reuse code quickly and efficiently. Game Extensions allow you to add your own components and systems for later use. _Note. This is a bit more advanced and are used to add extensions on top of the engine. If you have not created a game using the engine, or have no clue what you are doing, do not worry about this._
+Extensions are incredibly helpful for those who want to reuse code quickly and efficiently. Game Extensions allow you to add your own components and systems for later use. 
+
+_Note. This is a bit more advanced and are used to add extensions on top of the engine. If you have not created a game using the engine, or have no clue what you are doing, do not worry about this._
 
 # Creation
 To actually use the Game Extension class, your best method of attack would be to follow these steps:
