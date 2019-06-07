@@ -87,7 +87,7 @@ Entity.CreateSprite(string name, Texture texture, string tag(optional), string s
 * tag - The tag of the entity.
 * scene - The scene of the entity.
 
-### Clone Entity (new)
+### Clone Entity
 **Summary**
 Duplicates an entity.
 
