@@ -57,7 +57,7 @@
 * [ECS Basics](https://github.com/rogersteve97/Tynted-Engine/wiki/ECS-Basics)
 * [Game and Scenes](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Games-and-Scenes)
 
-<h3 align="center"><a href="https://github.com/NocturnalWisp/Tynted-Engine/wiki/ECSManager">ECS Manager</a></h3>  
+<!-- <h3 align="center"><a href="https://github.com/NocturnalWisp/Tynted-Engine/wiki/ECSManager">ECS Manager</a></h3> -->
 
 ## **[Your First Game](https://github.com/NocturnalWisp/Tynted-Engine/wiki/First-Game)**
 * [Your First System](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Your-First-System)
@@ -77,6 +77,8 @@
 * [Attributes](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes)
 * [Events](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Events)
 
+## Managers
+**[ECSManager](https://github.com/NocturnalWisp/Tynted-Engine/wiki/ECSManager)**  
 **[Input](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Input)**  
 **[Audio](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Audio)**  
 
