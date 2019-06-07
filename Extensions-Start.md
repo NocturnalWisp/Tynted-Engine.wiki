@@ -21,3 +21,6 @@ Using the extension takes a couple of steps.
 LoadExtension<YourExtensionClassName>();
 ```
 4. You can now utilize each of the systems and components in your engine.
+
+# API
+Once you have done all of the above, you may need to see exactly what functions and aspects you can change in the GameExtensions Class. You can check that out [here](https://github.com/NocturnalWisp/Tynted-Engine/wiki/GameExtension-Class).
