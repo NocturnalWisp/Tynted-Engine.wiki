@@ -60,7 +60,7 @@ Unloads all the currently loaded scenes.
 
 **Implementation**
 ```csharp
-SceneManager.UnloadAllScenes(bool closing(optional))
+SceneManager.UnloadAllScenes()
 ```
 
 **Vars**
