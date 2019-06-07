@@ -101,16 +101,3 @@ Entity.CloneEntity(string clonable, string entityName, string clonableTag, strin
 * entityName - The name of the new entity.
 * clonableTag - The tag of the entity to clone.
 * clonableSceneName - The scene of the entity to clone.
-
-
-### Clone Entity (by id)
-**Summary**
-Duplicates an entity.
-
-**Implementation**
-```csharp
-Entity.CloneEntity(int entityID)
-```
-
-**Vars**
-* entityID - The ID of the entity to duplicate.
