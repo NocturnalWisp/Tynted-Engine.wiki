@@ -24,17 +24,17 @@ public class YourGameName : Game
 
     public override void Initialize()
     {
-        
+        base.Initialize();
     }
 
     public override void Update(GameTime gameTime)
     {
-        
+        base.Update(gameTime);
     }
 
     public override void Draw(RenderWindow renderWindow)
     {
-        
+        base.Draw(renderWindow);
     }
 }
 ```
@@ -53,6 +53,8 @@ public class YourGameName : Game
 
     public override void Initialize()
     {
+        base.Initialize();
+
         //Create the entity.
         ECSManager.CreateEntity("Test1");
         
