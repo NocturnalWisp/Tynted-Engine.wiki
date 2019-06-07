@@ -3,7 +3,7 @@ Controls various scene management functions.
 
 
 ### Load Scene
-**Summary**
+**Summary**  
 Loads a scene from a file to be handled by the game.
 
 **Implementation**
@@ -16,7 +16,7 @@ SceneManager.LoadScene(Scene scene)
 
 
 ### Load Scene On Top
-**Summary**
+**Summary**  
 Loads a scene without closing all other scenes.
 
 **Implementation**
@@ -29,7 +29,7 @@ SceneManager.LoadSceneOnTop(Scene scene)
 
 
 ### Unload Scene (by name)
-**Summary**
+**Summary**  
 Unloads the scene handled by the game.
 
 **Implementation**
@@ -42,7 +42,7 @@ SceneManager.UnloadScene(string sceneName)
 
 
 ### Unload Scene (by object)
-**Summary**
+**Summary**  
 Unloads the scene by the object reference.
 
 **Implementation**
@@ -55,7 +55,7 @@ SceneManager.UnloadScene(Scene scene)
 
 
 ### Unload All Scenes
-**Summary**
+**Summary**  
 Unloads all the currently loaded scenes.
 
 **Implementation**
@@ -69,7 +69,7 @@ SceneManager.UnloadAllScenes()
 
 
 ### Pause Scene (by name)
-**Summary**
+**Summary**  
 Pauses a scene that has been loaded by the game.
 
 **Implementation**
@@ -82,7 +82,7 @@ SceneManager.PauseScene(string sceneName)
 
 
 ### Pause Scene (by object)
-**Summary**
+**Summary**  
 Pauses the scene by the object reference.
 
 **Implementation**
@@ -95,7 +95,7 @@ SceneManager.PauseScene(Scene scene)
 
 
 ### Resume Scene (by name)
-**Summary**
+**Summary**  
 Resumes a scene that has been loaded by the game.
 
 **Implementation**
@@ -108,7 +108,7 @@ SceneManager.ResumeScene(string sceneName)
 
 
 ### Resume Scene (by object)
-**Summary**
+**Summary**  
 Resumes the scene by the object reference.
 
 **Implementation**
@@ -121,7 +121,7 @@ SceneManager.ResumeScene(Scene scene)
 
 
 ### Scene Exists
-**Summary**
+**Summary**  
 Returns whether the scene has been loaded or not.
 
 **Implementation**
@@ -137,7 +137,7 @@ SceneManager.SceneExists(string sceneName)
 
 
 ### Get Scene By Name
-**Summary**
+**Summary**  
 Returns a scene if found by the name given.
 
 **Implementation**
