@@ -46,6 +46,8 @@ public class YourGameName : Game
 
     public override void Initialize()
     {
+        base.Initialize();
+
         ECSManager.AddSystem(typeof(MovingObjectSystem));
         //IMPORTANT!!!! ADD Component HERE.
         ECSManager.AddComponent(typeof(Health));
@@ -80,6 +82,8 @@ public class YourGameName : Game
 
     public override void Initialize()
     {
+        base.Intitialize();
+
         ECSManager.AddSystem(typeof(MovingObjectSystem));
         ECSManager.AddComponent(typeof(Health));
         
