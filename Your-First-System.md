@@ -6,7 +6,7 @@ First you need to create your own custom class inheriting from [System](https://
 ```csharp
 using Tynted;
 
-public class MovingObjectSystem : System
+public class MovingObjectSystem : Tynted.System
 {
     
 }
@@ -18,7 +18,7 @@ Now we can implement the overrides. (Same as the game class with two extra.)
 using Tynted;
 using Tynted.SFML.Graphics;
 
-public class MovingObjectSystem : System
+public class MovingObjectSystem : Tynted.System
     public override void Initialize()
     {
 	base.Initialize();
@@ -55,7 +55,7 @@ using Tynted.SFML.Graphics;
 using Transform = Components.Transform;
 
 [GetComponents(typeof(Components.Transform))]
-public class MovingObjectSystem : System
+public class MovingObjectSystem : Tynted.System
     public override void Initialize()
     {
 	base.Initialize();
@@ -81,7 +81,7 @@ using Tynted.SFML.Graphics;
 using Transform = Components.Transform;
 
 [GetComponents(typeof(Components.Transform))]
-public class MovingObjectSystem : System
+public class MovingObjectSystem : Tynted.System
     private float objectMoveSpeed;
 
     public override void Initialize()
