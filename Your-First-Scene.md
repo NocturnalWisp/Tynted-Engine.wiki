@@ -102,7 +102,7 @@ public class YourGameName : Game
         var scale = new Vec2(1, 1);
         
         //Put the path where ever your scene file is.
-        var scene = new Scene("\Res\scene.json", true, new Dictionary<string, object>()
+        var scene = new Scene("\Res\scene.json", new Dictionary<string, object>()
         {
             {"pos", pos},
             {"scale", scale},
@@ -144,7 +144,7 @@ public class YourGameName : Game
         var scale = new Vec2(1, 1);
         
         //Put the path where ever your scene file is, and define the variables the scene file can use.
-        var scene = new Scene("\Res\scene.json", true, new Dictionary<string, object>()
+        var scene = new Scene("\Res\scene.json", new Dictionary<string, object>()
         {
             {"pos", pos},
             {"scale", scale},
