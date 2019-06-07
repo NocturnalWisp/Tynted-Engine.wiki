@@ -84,8 +84,8 @@
 **[Audio](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Audio)**  
 
 ## Extensions
-**[Getting Started](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Extensions-Start)**
-**[Creation](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Extension-Creation)**
+**[Getting Started](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Extensions-Start)**  
+**[Creation](https://github.com/NocturnalWisp/Tynted-Engine/wiki/Extension-Creation)**  
 
 <h1 align="center"><b><a href="https://github.com/NocturnalWisp/Tynted-Engine/wiki/Examples">Examples</a></b></h1>
 
