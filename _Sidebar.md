@@ -48,6 +48,7 @@
 <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/AudioManager-Class>AudioManager Class</a></li>
 <li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/Util-Functions>Util Namespace</a></li>
 </ul>
+<li><a href=https://github.com/NocturnalWisp/Tynted-Engine/wiki/GameExtension-Class>GameExtension Class</a></li>
 </pre>
 </details>
 
