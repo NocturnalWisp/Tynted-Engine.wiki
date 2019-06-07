@@ -141,11 +141,11 @@ Adds multiple components to entities.
 
 **Implementation**
 ```csharp
-RegisterEntityComponents(List<EntityComponentIdentifier> entityComponents)
+RegisterEntityComponents(params EntityComponentIdentifier[] entityComponents)
 ```
 
 **Vars**
-* entityComponents - List of [EntityComponentIdentifier](https://github.com/NocturnalWisp/Tynted-Engine/wiki/EntityComponentIdentifier-Struct)'s that add components to entities.
+* entityComponents - Array of [EntityComponentIdentifier](https://github.com/NocturnalWisp/Tynted-Engine/wiki/EntityComponentIdentifier-Struct) that add components to entities.
 
 
 ## Remove Entity Component
