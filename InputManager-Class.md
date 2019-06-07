@@ -1,40 +1,40 @@
 ### Add Binding
-**Summary**
+**Summary**  
 Registers a new input mapping.
 
-**Implementation**
+**Implementation**  
 ```csharp
 InputManager.AddBinding(KeyBinding keyBinding)
 ```
 
-**Vars**
+**Vars**  
 * keyBinding - The binding to map input to.
 
 
 ### Remove Binding
-**Summary**
+**Summary**  
 Removes an input mapping based on it's name.
 
-**Implementation
+**Implementation**  
 ```csharp
 InputManager.RemoveBinding(string name)
 ```
 
-**Vars**
+**Vars**  
 * name - The name of the input binding.
 
 
 ### Get Binding
-**Summary**
+**Summary**  
 Returns an input mapping based on it's name.
 
-**Implementation
+**Implementation**  
 ```csharp
 InputManager.GetBinding(string name)
 ```
 
-**Vars**
+**Vars**  
 * name - The name of the input binding.
 
-**Returns**
+**Returns**  
 * KeyBinding - The resulting key binding if found.
