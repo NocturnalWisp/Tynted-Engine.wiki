@@ -21,17 +21,17 @@ using Tynted.SFML.Graphics;
 public class MovingObjectSystem : System
     public override void Initialize()
     {
-	
+	base.Initialize();
     }
 
     public override void Update(GameTime gameTime)
     {
-        
+	base.Update(gameTime);
     }
 
     public override void Draw(RenderWindow renderWindow)
     {
-        
+	base.Draw(renderWindow);
     }
 }
 ```
@@ -58,17 +58,17 @@ using Transform = Components.Transform;
 public class MovingObjectSystem : System
     public override void Initialize()
     {
-	
+	base.Initialize();
     }
 
     public override void Update(GameTime gameTime)
     {
-        
+	base.Update(gameTime);
     }
 
     public override void Draw(RenderWindow renderWindow)
     {
-        
+	base.Draw(renderWindow);
     }
 }
 ```
@@ -86,11 +86,15 @@ public class MovingObjectSystem : System
 
     public override void Initialize()
     {
+	base.Initialize();
+
 	objectMoveSpeed = 50.0f;
     }
 
     public override void Update(GameTime gameTime)
     {
+        base.Update(gameTime);
+
         //This gets all the entities the system has grabbed.
         var allEntities = GetEntities();
 
@@ -125,6 +129,8 @@ public class YourGameName : Game
 
     public override void Initialize()
     {
+        base.Initialize();
+
         //IMPORTANT!!!! ADD SYSTEM HERE.
         ECSManager.AddSystem(typeof(MovingObjectSystem));
         
