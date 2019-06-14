@@ -37,12 +37,13 @@ public class MovingObjectSystem : Tynted.System
 ```
 
 ## Attributes
-This topic is a bit more complicated and involves using attributes to determine what entities the system will have access to. There are currently 3 different attributes that determine different aspects of an entity:
+This topic is a bit more complicated and involves using attributes to determine what entities the system will have access to. There are currently 4 different attributes that determine different aspects of an entity:
 * [GetComponents](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes-Reference) - Requires the entity to have each of the passed components.
 * [RequireTags](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes-Reference) - Selects only entities with one of those tags.
 * [RequireScenes](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes-Reference) - Selects only the entities in one of those scenes.
+* [Manager](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes-Reference) - Overrides all the previous tags to not select any entities. This is for globally run systems that don't run onentities.
 
-To start off simple, we are going to use GetComponents. It's syntax is easy enough:
+To start off simple, we are going to use GetComponents. Its syntax is easy enough:
 ```csharp
 [GetComponents(typeof(Components.Transform))]
 ```
