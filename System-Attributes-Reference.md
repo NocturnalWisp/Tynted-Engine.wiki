@@ -71,7 +71,8 @@ public class system : System
 * tags - Array of scene names.
 
 # Manager
-
+**Summary**  
+Overrides all other attributes and doesn't grab any entities to be used. Sort of like an entity-less system.
 
 ### Constructor
 **Summary**
