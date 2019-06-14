@@ -69,3 +69,16 @@ public class system : System
 
 **Vars**
 * tags - Array of scene names.
+
+# Manager
+
+
+### Constructor
+**Summary**
+Adds the attribute to the class.
+
+**Implementation**
+```csharp
+[Manager()]
+public class system : System
+```
