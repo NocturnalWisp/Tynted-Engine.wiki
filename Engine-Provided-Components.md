@@ -4,7 +4,7 @@ At the moment there are 2 engine provided components.
 * Transform
 * SpriteRenderee
 
-You can utilize these different components as you like, or you can even remove them if you don't want to use them at all. _Note. You need to remove each of the systems that the engine comes with as well._
+You can utilize these different components as you like, or you can even remove them if you don't want to use them at all. _Note. You would also need to remove each of the systems that the engine comes with as well._
 
 Here are the constructors for them:
 ```csharp
