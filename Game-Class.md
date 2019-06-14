@@ -16,12 +16,22 @@ Game(GameOptions options)
 
 
 ### Run
-**Summary**
+**Summary**  
 Begins initializing and running the main game loop.
 
 **Implementation**
 ```csharp
 Run()
+```
+
+
+### Quit
+**Summary**  
+Closes the game and stops running the main game loop.
+
+**Implementation**
+```csharp
+Quit()
 ```
 
 
