@@ -9,6 +9,7 @@ You can utilize these different components as you like, or you can even remove t
 Here are the constructors for them:
 ```csharp
 Transform t = new Transform(position, rotation(optional), scale(optional));
+- Transform t = new Transform(position, rotation(optional), scale(optional), parent(optional));
 SpriteRenderee sr = new SpriteRenderee(texture);
 ```
 
