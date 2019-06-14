@@ -1,9 +1,8 @@
 # Getting Started
 
-At the moment there are 3 engine provided components.
+At the moment there are 2 engine provided components.
 * Transform
 * SpriteRenderee
-* RigidBody
 
 You can utilize these different components as you like, or you can even remove them if you don't want to use them at all. _Note. You need to remove each of the systems that the engine comes with as well._
 
@@ -11,7 +10,6 @@ Here are the constructors for them:
 ```csharp
 Transform t = new Transform(position, rotation(optional), scale(optional));
 SpriteRenderee sr = new SpriteRenderee(texture);
-RigidBody rb = new RigidBody(initialVelocity, world, mass(optional), shape(optional));
 ```
 
 The attributes for each:
@@ -29,10 +27,6 @@ The attributes for each:
     * **LocalScale** - Returns the scale of the transform.
 * SpriteRenderee
     * Sprite - The resulting sprite the component creates based off of the texture given. (SFML)
-* RigidBody (Box2D)
-    * velocity - The speed of the rigidbody.
-    * mass - The mass of the rigidbody.
-    * body - The body of the rigidbody.
 
 # Conclusion
 Overall these should be helpful in multiple different circumstances, however; you are welcome to use these components in any way you want, or not at all.
