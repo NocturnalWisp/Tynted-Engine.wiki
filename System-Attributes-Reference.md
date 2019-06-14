@@ -72,7 +72,7 @@ public class system : System
 
 # Manager
 **Summary**  
-Overrides all other attributes and doesn't grab any entities to be used. Sort of like an entity-less system.
+Overrides all other attributes and doesn't grab any entities to be used. Basically an entity-less system.
 
 ### Constructor
 **Summary**
