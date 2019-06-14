@@ -41,7 +41,7 @@ This topic is a bit more complicated and involves using attributes to determine 
 * [GetComponents](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes-Reference) - Requires the entity to have each of the passed components.
 * [RequireTags](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes-Reference) - Selects only entities with one of those tags.
 * [RequireScenes](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes-Reference) - Selects only the entities in one of those scenes.
-* [Manager](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes-Reference) - Overrides all the previous tags to not select any entities. This is for globally run systems that don't run onentities.
+* [Manager](https://github.com/NocturnalWisp/Tynted-Engine/wiki/System-Attributes-Reference) - Overrides all the previous tags to not select any entities. This is for globally run systems that don't run on entities.
 
 To start off simple, we are going to use GetComponents. Its syntax is easy enough:
 ```csharp
