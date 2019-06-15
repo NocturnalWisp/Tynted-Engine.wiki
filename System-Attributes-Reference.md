@@ -80,6 +80,6 @@ Adds the attribute to the class.
 
 **Implementation**
 ```csharp
-[Manager()]
+[Manager]
 public class system : System
 ```
